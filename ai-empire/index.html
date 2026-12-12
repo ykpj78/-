@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>AI 帝国 · 模拟经营</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app" class="hidden">
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">◆</span>
+      <div class="btitle">
+        <b id="companyName">星火智能</b>
+        <small id="dateLabel">第1年 · 第1周</small>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat" title="资金"><span class="ic">💰</span><b id="statMoney">¥300万</b></div>
+      <div class="stat" title="周收支"><b id="statFlow" class="mini">+0</b></div>
+      <div class="stat" title="声望"><span class="ic">⭐</span><b id="statFame">10</b></div>
+      <div class="stat" title="员工"><span class="ic">👥</span><b id="statStaff">5</b></div>
+      <div class="stat" title="用户"><span class="ic">🌏</span><b id="statUsers">0</b></div>
+    </div>
+    <div class="speedctl">
+      <button id="btnPause" title="暂停/继续">⏸</button>
+      <button data-speed="1" class="spd on">▶</button>
+      <button data-speed="2" class="spd">▶▶</button>
+      <button data-speed="4" class="spd">▶▶▶</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page" id="page-overview"><div class="wrap" id="wrap-overview"></div></section>
+    <section class="page" id="page-research"><div class="wrap" id="wrap-research"></div></section>
+    <section class="page" id="page-products"><div class="wrap" id="wrap-products"></div></section>
+    <section class="page" id="page-team"><div class="wrap" id="wrap-team"></div></section>
+    <section class="page" id="page-ops"><div class="wrap" id="wrap-ops"></div></section>
+    <section class="page" id="page-market"><div class="wrap" id="wrap-market"></div></section>
+    <section class="page" id="page-finance"><div class="wrap" id="wrap-finance"></div></section>
+    <section class="page" id="page-more"><div class="wrap" id="wrap-more"></div></section>
+  </main>
+
+  <nav id="tabs">
+    <button class="tab on" data-tab="overview" data-act="tab" data-arg="overview"><span>🏙️</span><i>总览</i></button>
+    <button class="tab" data-tab="research" data-act="tab" data-arg="research"><span>🔬</span><i>研发</i></button>
+    <button class="tab" data-tab="products" data-act="tab" data-arg="products"><span>🚀</span><i>产品</i></button>
+    <button class="tab" data-tab="team" data-act="tab" data-arg="team"><span>👥</span><i>团队</i></button>
+    <button class="tab" data-tab="ops" data-act="tab" data-arg="ops"><span>⚙️</span><i>运营</i></button>
+    <button class="tab" data-tab="market" data-act="tab" data-arg="market"><span>📣</span><i>市场</i></button>
+    <button class="tab" data-tab="finance" data-act="tab" data-arg="finance"><span>🏦</span><i>融资</i></button>
+    <button class="tab" data-tab="more" data-act="tab" data-arg="more"><span>🏅</span><i>更多</i></button>
+  </nav>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<div id="splash">
+  <div class="splash-card">
+    <div class="splash-logo">◆</div>
+    <h1>AI 帝国</h1>
+    <p class="sub">模拟经营 · 从车库到 AGI 之路</p>
+    <div class="splash-field" id="newGameField">
+      <label>公司名称</label>
+      <input id="companyInput" maxlength="10" value="星火智能">
+    </div>
+    <button class="big-btn primary" id="btnNew">🚀 开始新游戏</button>
+    <button class="big-btn ghost hidden" id="btnContinue">📂 继续经营</button>
+    <button class="big-btn ghost" id="btnHelp0">📖 游戏说明</button>
+    <p class="tiny">自动存档 · 离线可玩 · v1.0</p>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
